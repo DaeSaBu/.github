@@ -206,11 +206,31 @@ AI 분석은 수십 초가 걸리기 때문에, 영상 업로드 완료 이벤�
 
 ## 👥 팀 소개
 
-| 이름 | 역할 | 담당 | GitHub |
-|---|---|---|---|
-| 임재현 | PM · 백엔드 | 일정 관리, 서버 · AI · 결제 | [@hyeonZIP](https://github.com/hyeonZIP) |
-| 박재성 | 프런트엔드 · 인프라 · 마케팅 | 배포, 지표, 광고 · 베타 운영 | [@lucie-perusonari](https://github.com/lucie-perusonari) |
-| 이호용 | 기획 · 디자인 · 영업 | 기획, 디자인, 콘텐츠, 영업 | [@yeolleb](https://github.com/yeolleb) |
+<table>
+  <tr>
+    <td align="center" width="240">
+      <a href="https://github.com/hyeonZIP"><img src="https://github.com/hyeonZIP.png?size=200" width="110" alt="임재현" /></a><br/>
+      <b>임재현</b><br/>
+      <a href="https://github.com/hyeonZIP">@hyeonZIP</a><br/>
+      <sub>PM · 백엔드</sub><br/>
+      <sub>일정 관리, 서버 · AI · 결제</sub>
+    </td>
+    <td align="center" width="240">
+      <a href="https://github.com/lucie-perusonari"><img src="https://github.com/lucie-perusonari.png?size=200" width="110" alt="박재성" /></a><br/>
+      <b>박재성</b><br/>
+      <a href="https://github.com/lucie-perusonari">@lucie-perusonari</a><br/>
+      <sub>프런트엔드 · 인프라 · 마케팅</sub><br/>
+      <sub>배포, 지표, 광고 · 베타 운영</sub>
+    </td>
+    <td align="center" width="240">
+      <a href="https://github.com/yeolleb"><img src="https://github.com/yeolleb.png?size=200" width="110" alt="이호용" /></a><br/>
+      <b>이호용</b><br/>
+      <a href="https://github.com/yeolleb">@yeolleb</a><br/>
+      <sub>기획 · 디자인 · 영업</sub><br/>
+      <sub>기획, 디자인, 콘텐츠, 영업</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
