@@ -86,11 +86,42 @@
 | 누적 설치 | **4,566건** |
 | 11월 월간 리텐션 | **32%** |
 | 교육 만족도 (앱 내 설문) | **87.1%** |
-| App Store 평점 | **4.5** |
-| 온보딩 완료율 | 35% → **86%** |
+| 스토어 평점 | **4.5 이상** (App Store 4.5 · Google Play 4.6) |
 | 교육 영상 | **585편** 제작 (12주간 11회 촬영) |
 
 반려동물학과 교수, 현직 훈련사와 함께 콘텐츠를 만들고 자문 평가를 받았으며, 동명대학교 · 신안산대학교 · 한국애견협회 · 케어해줄개와 업무협약(MOU)을 맺었습니다.
+
+<table>
+  <tr>
+    <td align="center"><img src="images/mou/dongmyung.jpg" width="380" alt="동명대학교 MOU" /></td>
+    <td align="center"><img src="images/mou/shinansan.jpg" width="380" alt="신안산대학교 MOU" /></td>
+  </tr>
+  <tr>
+    <td align="center">동명대학교</td>
+    <td align="center">신안산대학교</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/mou/kkc.jpg" width="380" alt="한국애견협회 MOU" /></td>
+    <td align="center"><img src="images/mou/careheajulgae.jpg" width="380" alt="케어해줄개 MOU" /></td>
+  </tr>
+  <tr>
+    <td align="center">한국애견협회</td>
+    <td align="center">케어해줄개</td>
+  </tr>
+</table>
+
+### 📰 언론 보도
+
+<img src="images/press/busan-ilbo.jpg" width="480" alt="부산일보 멍코치 동명대 협력 기사" />
+
+| 날짜 | 매체 | 기사 |
+|---|---|---|
+| 2026.10.26 | 서울신문 | [반려견 교육 사각지대 해소 나선 ‘멍코치’, 초보 보호자 위한 교육 가이드 공개](https://www.seoul.co.kr/news/economy/2026/10/26/20261026500117) |
+| 2026.10.27 | E동아 | [초보 보호자도 쉽게 따라 하는 반려견 교육… ‘멍코치’, 단계별 커리큘럼 선보여](https://edu.donga.com/news/articleView.html?idxno=113211) |
+| 2026.10.28 | 부산일보 | [동명대 애견미용·행동교육전공, AI 반려견 교육 플랫폼 ‘멍코치’와 협력](https://www.busan.com/view/busan/view.php?code=2026102817360576470) |
+| 2026.10.28 | 데일리경제 | [멍코치, 동명대학교 반려동물케어학부와 산학협력 MOU 체결](https://www.kdpress.co.kr/news/articleView.html?idxno=209562) |
+| 2026.10.28 | 대한경제 | [동명대, AI 반려견 교육 플랫폼과 산학협력… 실무역량 강화 (부산·경남 대학 브리핑)](https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610281501429000597) |
+| 2026.10.29 | 베리타스알파 | [동명대 애견미용/행동교육전공 AI 반려견 교육 플랫폼 '멍코치'와 산학 협력](https://www.veritas-a.com/news/articleView.html?idxno=634083) |
 
 ## 🤖 AI 행동 분석 품질 검증
 
@@ -113,9 +144,9 @@ AI 분석 결과를 실제 전문가 판단과 비교해 검증하고 개선했�
 | 날짜 | 내용 |
 |---|---|
 | 2026.06 | 보호자 설문 · 인터뷰로 문제 검증 |
-| 2026.07.02 | AI·SW마에스트로 기획심의 |
+| 2026.06.26 | AI·SW마에스트로 기획심의 발표 |
 | 2026.09.13 | **iOS 출시** |
-| 2026.09.22 | 중간점검 |
+| 2026.09.19 | 중간 발표 |
 | 2026.10.04 | **Android 출시** |
 | 2026.10.16 ~ 10.23 | 보호자 베타테스트 |
 | 2026.10.17 | UI/UX 개편 |
