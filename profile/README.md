@@ -1,10 +1,10 @@
 # 🦴 멍코치 (MeongCoach) — 내 손 안의 AI 훈련사
 
-<img width="1672" height="941" alt="멍코치 소개 이미지" src="https://github.com/user-attachments/assets/3c462e00-a515-4c19-b0b2-a04a2f701691" />
+<img src="images/banner.jpg" width="100%" alt="강아지 훈련 막막할 때 — AI 분석·맞춤 추천, 전문가 참여" />
 
 초보 보호자가 **전문가가 만든 커리큘럼**을 한 단계씩 따라 하고, 훈련 영상을 올리면 **AI가 행동을 분석**해 주며, 막히면 **훈련사에게 1:1로 물어볼 수 있는** 반려견 교육 앱입니다.
 
-<a href="https://apps.apple.com/app/id6807482156">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.daesabu.meongcoach">Google Play</a>
+<a href="https://apps.apple.com/us/app/%EB%A9%8D%EC%BD%94%EC%B9%98-ai%EA%B0%80-%EB%B6%84%EC%84%9D%ED%95%98%EA%B3%A0-%EC%B6%94%EC%B2%9C%ED%95%98%EB%8A%94-%EB%A7%9E%EC%B6%A4%ED%98%95-%EA%B0%95%EC%95%84%EC%A7%80-%ED%9B%88%EB%A0%A8-%EC%95%B1/id6807482156">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.daesabu.meongcoach&hl=ko">Google Play</a>
 
 ## 목차
 
